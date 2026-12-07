@@ -1,0 +1,227 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 340px;
+  font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 2px solid #c9a227;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border: 2px solid #c9a227;
+  transform: rotate(45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logo::after {
+  content: "A";
+  transform: rotate(-45deg);
+  font-weight: 700;
+  font-size: 17px;
+  color: #111;
+}
+
+h1 {
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  font-size: 11px;
+  color: #8a6d1b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+main { padding: 14px 16px; }
+
+.today {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.next-d {
+  font-size: 12px;
+  color: #8a6d1b;
+  margin-bottom: 10px;
+}
+
+.step-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.step-card h2,
+.reminder-card h2 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #8a6d1b;
+  margin-bottom: 8px;
+}
+
+.step {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  padding: 6px 0;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.step input {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: #c9a227;
+  flex-shrink: 0;
+}
+
+.step small { color: #666; }
+
+.step.done span { color: #888; }
+
+#markAll {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #c9a227;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#markAll:hover { background: #b3921f; }
+
+.progress-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.progress-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.progress-top span:last-child { color: #8a6d1b; }
+
+.progress-bar {
+  height: 6px;
+  background: #eee;
+  border-radius: 3px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0;
+  background: #c9a227;
+  border-radius: 3px;
+}
+
+.history {
+  display: flex;
+  gap: 5px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.dot.done { background: #c9a227; }
+
+.dot.today {
+  background: #fff;
+  border: 2px solid #c9a227;
+  width: 10px;
+  height: 10px;
+}
+
+.dot.today.done { background: #c9a227; }
+
+.reminder-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.reminder-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.reminder-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #c9a227;
+}
+
+.reminder-row input[type="time"] {
+  font-size: 13px;
+  padding: 2px 4px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.reminder-note {
+  font-size: 11px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.caution {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #666;
+  margin-top: 4px;
+}
+
+footer {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px 14px;
+  border-top: 1px solid #eee;
+}
+
+footer a {
+  font-size: 12px;
+  color: #8a6d1b;
+  text-decoration: none;
+}
+
+footer a:first-child { font-weight: 700; }
+footer a:hover { text-decoration: underline; }

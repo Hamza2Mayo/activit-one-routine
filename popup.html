@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ACTIVIT ONE Routine</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">A</div>
+    <div>
+      <h1>ACTIVIT ONE</h1>
+      <p class="tagline">Complete Nutrition. One System.</p>
+    </div>
+  </header>
+
+  <main>
+    <p class="today" id="todayLine">Today is Day 1 of the month.</p>
+    <p class="next-d" id="nextDLine"></p>
+
+    <section id="day1" class="step-card">
+      <h2>Day 1 &mdash; once a month</h2>
+      <label class="step">
+        <input type="checkbox" id="check-d">
+        <span>
+          <strong>ACTIVIT-D</strong> &mdash; full 20 mL bottle, with a meal<br>
+          <small>Vitamin D3 200,000 IU + Vitamin K2 1,000 mcg (MK-7)</small>
+        </span>
+      </label>
+    </section>
+
+    <section id="day2" class="step-card">
+      <h2>From Day 2</h2>
+      <label class="step">
+        <input type="checkbox" id="check-b12">
+        <span>
+          <strong>ACTIVIT B12</strong> &mdash; 1 chewable, before breakfast<br>
+          <small>Methylcobalamin 1,000 mcg</small>
+        </span>
+      </label>
+      <label class="step">
+        <input type="checkbox" id="check-multi">
+        <span>
+          <strong>ACTIVIT Multivitamin</strong> &mdash; 1 tablet, after breakfast<br>
+          <small>24 nutrients, including D3 5,000 IU, magnesium 400 mg, zinc 11 mg</small>
+        </span>
+      </label>
+    </section>
+
+    <button id="markAll" type="button">Mark all done for today</button>
+
+    <section class="progress-card">
+      <div class="progress-top">
+        <span id="progressLabel">0 of 0 days done this month</span>
+        <span id="streakLabel"></span>
+      </div>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <div class="history" id="historyStrip" title="Last 14 days"></div>
+    </section>
+
+    <section class="reminder-card">
+      <h2>Daily reminder</h2>
+      <label class="reminder-row">
+        <input type="checkbox" id="reminderOn">
+        <span>Remind me every morning</span>
+      </label>
+      <label class="reminder-row">
+        <span>Time</span>
+        <input type="time" id="reminderTime" value="08:00">
+      </label>
+      <p class="reminder-note" id="reminderNote"></p>
+    </section>
+
+    <p class="caution">If your 25-OH vitamin D level is above 95 ng/mL, skip ACTIVIT-D for at least one month and consult a doctor.</p>
+  </main>
+
+  <footer>
+    <a id="buyLink" href="https://iamactivit.com/products/activit-one" target="_blank">Get ACTIVIT ONE</a>
+    <a href="https://iamactivit.com/pages/faqs" target="_blank">Routine FAQs</a>
+    <a href="https://iamactivit.com/blogs/health-blog" target="_blank">Health blog</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
